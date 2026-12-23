@@ -39,7 +39,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-bdc96c75fca19f231136065ea4fc4409.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-abe664fdd9047d7524dbcaad8e28a4cf.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -242,7 +242,7 @@ ul.task-list li input[type="checkbox"] {
     var endpoint = form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/');
     button.disabled = true;                        // stop double-clicks sending twice
     status.textContent = 'Sending…';
-    var slow = setTimeout(function () { status.textContent = 'Still sending, please wait…'; }, 8000);
+    var slow = setTimeout(function () { status.textContent = 'Still sending. This can take up to a minute, so please keep this page open…'; }, 8000);
     fetch(endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },

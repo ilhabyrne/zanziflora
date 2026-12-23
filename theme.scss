@@ -490,11 +490,16 @@ a { text-decoration: none; }
 // ============================================================
 // Team page — ::: {.team} containing ::: {.team-member} blocks
 // ============================================================
+// 4 cards per row on desktop, 2 on tablets, 1 on phones; a part-filled last row is centred
 .team {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 2rem;
 }
+.team > .team-member { flex: 0 0 calc((100% - 6rem) / 4); }
+@media (max-width: 1199.98px) { .team > .team-member { flex-basis: calc((100% - 2rem) / 2); } }
+@media (max-width: 575.98px)  { .team > .team-member { flex-basis: 100%; } }
 .team-member {
   background: #fff;
   padding: 2.75rem 2rem 2.25rem;

@@ -96,7 +96,7 @@ description: "Contact Zanzibar Flowers (Zanziflora), Kiwengwa, North Zanzibar, a
     var endpoint = form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/');
     button.disabled = true;                        // stop double-clicks sending twice
     status.textContent = 'Sending…';
-    var slow = setTimeout(function () { status.textContent = 'Still sending, please wait…'; }, 8000);
+    var slow = setTimeout(function () { status.textContent = 'Still sending. This can take up to a minute, so please keep this page open…'; }, 8000);
     fetch(endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },

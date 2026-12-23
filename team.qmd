@@ -2,7 +2,7 @@
 title: "Our team"
 subtitle: "The people behind Zanzibar Flowers"
 title-block-banner: images/our-team-header.jpg
-description: "Meet the Zanzibar Flowers team, including Director and agricultural economist Peter Byrne and Team Lead Shebani."
+description: "Meet the Zanzibar Flowers team, including Director and agricultural economist Peter Byrne, shareholder and tourism expert Antonella Balestra Byrne, and Team Lead Shebani."
 ---
 
 ::: {.band .narrow .center}
@@ -22,6 +22,16 @@ Zanzibar Flowers began as a partnership between a foreign investor and local par
 ### Peter Byrne
 
 [Director & Agricultural Economist]{.role}
+
+<!-- TODO: add a short bio and photo -->
+:::
+
+::: {.team-member}
+[AB]{.avatar}
+
+### Antonella Balestra Byrne
+
+[Shareholder & Tourism Expert]{.role}
 
 <!-- TODO: add a short bio and photo -->
 :::
