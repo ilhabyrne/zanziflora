@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+  resources:
+    - images/
+    - .nojekyll   # tells GitHub Pages to serve docs/ as-is
+
+website:
+  title: "Zanzibar Flowers"
+  description: "Zanzibar Flowers (Zanziflora) is a horticulture and conservation enterprise on a 62-hectare farm at Kiwengwa, North Zanzibar, that protects 35 hectares of native coastal forest."
+  # TODO: change if the GitHub repo is not called "zanziflora", or when a custom domain is added
+  site-url: https://ilhabyrne.github.io/zanziflora
+  favicon: images/favicon.png
+  open-graph:
+    image: images/hero-bougainvillea.jpg
+  page-navigation: false
+  search: false
+  navbar:
+    title: "Zanzibar Flowers"
+    collapse-below: xl          # menu becomes a ☰ button below 1200 px wide
+    logo: images/logo-mark.png
+    logo-alt: "Zanziflora vanilla flower logo"
+    right:
+      - text: About us
+        href: about.qmd
+      - text: Our team
+        href: team.qmd
+      - text: Services & products
+        href: services.qmd
+      - text: Sustainability
+        href: sustainability.qmd
+      - text: Accommodation
+        href: accommodation.qmd
+      - text: Gallery
+        href: gallery.qmd
+      - text: Contact
+        href: contact.qmd
+
+format:
+  html:
+    theme: [default, theme.scss]
+    lang: en-GB
+    page-layout: custom
+    toc: false
+    anchor-sections: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    canonical-url: true
+    include-in-header: _head.html
+    include-after-body: _footer.html
+    filters:
+      - strip-comments.lua

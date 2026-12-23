@@ -1,0 +1,100 @@
+---
+title: "Accommodation"
+subtitle: "Self-catered stays in the heart of our native forest"
+# TODO: replace the colour with a photo when available, e.g. title-block-banner: images/vanilla-cottage.jpg
+title-block-banner: "#1e3a2b"
+description: "Self-catered cottages for longer-term stays in the native forest at Zanzibar Flowers, Kiwengwa, North Zanzibar, overlooking the Indian Ocean. Vanilla Cottage is complete and ready for guests."
+---
+
+<!-- ===== INTRO (owner's text, spelling and grammar corrected) ===== -->
+
+::: {.band .narrow .center}
+[Stay with us]{.eyebrow}
+
+## Your home away from home
+
+Designed for authentic, longer-term stays on the Spice Island of Zanzibar, our cottages are simple, comfortable, and positioned in the heart of our native forest, overlooking the Indian Ocean in the distance. We love being away from the bustle of the beaches and surrounded by native forest and the many animals that call it their home (many colobus monkeys, birds, frogs, and squirrels frequent the forest). We invite you to call the farm your home away from home and enjoy the serenity that comes from being so close to nature.
+
+*Our accommodation is a work in progress: Vanilla Cottage is complete and ready for guests, with more to come.*
+:::
+
+<!-- ===== VANILLA COTTAGE ===== -->
+
+::: {.band .tight-top}
+::: {.split}
+::: {}
+<!-- When photos arrive, replace the logo with e.g. ![](images/vanilla-cottage.jpg){fig-alt="Vanilla Cottage"} -->
+![](images/logo-vanilla-cottage.png){.logo-tile fig-alt="Vanilla Cottage logo, established 2023"}
+:::
+
+::: {}
+[Ready for guests]{.badge-ready}
+
+## Vanilla Cottage
+
+Our first guest cottage, aptly named for the vanilla growing on the farm, is complete and ready for guests.
+
+<!-- TODO: add details, e.g. bedrooms, number of guests, bathroom, kitchen, rates. -->
+
+[Enquire about Vanilla Cottage](contact.html?topic=accommodation){.btn-outline}
+:::
+:::
+:::
+
+<!-- ===== COLOBUS HOUSE ===== -->
+
+::: {.band .band-mint}
+::: {.split .reverse}
+::: {}
+![](images/house-verandah.jpg){fig-alt="A deck chair on the verandah of Colobus House, looking out to the garden"}
+:::
+
+::: {}
+[Our family home]{.badge-info}
+
+## Colobus House
+
+Colobus House is the farm's double-storey main house, where our family currently lives.
+:::
+:::
+:::
+
+<!-- ===== DURING YOUR STAY (owner's text, spelling and grammar corrected) ===== -->
+
+::: {.band}
+::: {.narrow-head .center}
+[During your stay]{.eyebrow}
+
+## Here to help
+:::
+
+::: {.cards}
+::: {.zf-card}
+### Self-catered
+
+All our accommodation is self-catered; however, we are here to help in any way during your stay, from organising or recommending local tours to helping you find places to buy food, eat out, and enjoy all that the island has to offer.
+:::
+
+::: {.zf-card}
+### Tours & transfers
+
+Our sister company Zanzibar Travel Services is one of the longest-running tour operators on the island, offering airport and island transfers in a fleet of air-conditioned and well-maintained minibuses driven by experienced local guides.
+:::
+
+::: {.zf-card}
+### Location
+
+We are a short drive from Kiwengwa Beach, which boasts many restaurants, shops, and hotels, and are well positioned for easy trips to the northern and southern ends of the island.
+:::
+:::
+:::
+
+<!-- ===== ENQUIRE ===== -->
+
+::: {.band .band-sage .narrow .center}
+## Enquire about staying
+
+To ask about availability at Vanilla Cottage, send us a message.
+
+[Contact us](contact.html?topic=accommodation){.btn-outline}
+:::

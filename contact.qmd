@@ -1,0 +1,150 @@
+---
+title: "Contact"
+subtitle: "Landscaping, plants, vanilla or a stay on the farm: send us a message"
+title-block-banner: "#2e5a3f"
+description: "Contact Zanzibar Flowers (Zanziflora), Kiwengwa, North Zanzibar, about landscaping, plants and fresh produce, vanilla, accommodation or forest visits."
+---
+
+<!-- ===== CONTACT FORM =====
+     Messages are sent through FormSubmit (https://formsubmit.co), which emails them to the
+     address in the form's action="..." line. No account is needed.
+     FIRST USE: the first message sent triggers a one-time "Activate form" email to that address.
+     Click the link in it, otherwise no messages are delivered.
+     The form cannot send from a page opened from your computer (file://), only from the live site.
+     OPTIONAL: the activation email also gives a random code that can replace the address in
+     action="...". Not essential, because the address is shown in the footer anyway.
+     Links such as contact.html?topic=vanilla pre-select the matching "Enquiry about" option. -->
+
+::: {.band}
+::: {.split .contact-split}
+::: {}
+[Send us a message]{.eyebrow}
+
+## Get in touch
+
+```{=html}
+<form id="contact-form" class="zf-form" action="https://formsubmit.co/peterbyrnetanzania@gmail.com" method="POST">
+  <div class="zf-form-pair">
+    <div>
+      <label for="cf-name">Name</label>
+      <input id="cf-name" name="name" type="text" autocomplete="name" required>
+    </div>
+    <div>
+      <label for="cf-email">Email</label>
+      <input id="cf-email" name="email" type="email" autocomplete="email" required>
+    </div>
+  </div>
+  <div class="zf-form-pair">
+    <div>
+      <label for="cf-phone">Phone <span class="optional">(optional)</span></label>
+      <input id="cf-phone" name="phone" type="tel" autocomplete="tel">
+    </div>
+    <div>
+      <label for="cf-topic">Enquiry about</label>
+      <select id="cf-topic" name="topic">
+        <option value="general">General enquiry</option>
+        <option value="landscaping">Landscape design &amp; installation</option>
+        <option value="plants">Plants, flowers &amp; fresh produce</option>
+        <option value="vanilla">Vanilla</option>
+        <option value="accommodation">Accommodation (Vanilla Cottage)</option>
+        <option value="eco-tourism">Forest visits &amp; eco-tourism</option>
+      </select>
+    </div>
+  </div>
+  <div>
+    <label for="cf-message">Message</label>
+    <textarea id="cf-message" name="message" rows="7" required></textarea>
+  </div>
+  <!-- spam trap: real visitors never see or fill this field -->
+  <input type="text" name="_honey" class="zf-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <input type="hidden" name="_subject" value="New enquiry from the Zanzibar Flowers website">
+  <input type="hidden" name="_template" value="table">
+  <button type="submit" class="btn-outline">Send message</button>
+  <p class="zf-form-status" role="status" aria-live="polite"></p>
+  <p class="zf-form-note">We use your details only to reply to your enquiry.</p>
+</form>
+
+<script>
+(function () {
+  var form = document.getElementById('contact-form');
+  if (!form) return;
+  var status = form.querySelector('.zf-form-status');
+
+  // Pre-select the topic from links like contact.html?topic=vanilla
+  var topic = new URLSearchParams(window.location.search).get('topic');
+  if (topic) {
+    Array.prototype.forEach.call(form.querySelector('#cf-topic').options, function (opt) {
+      if (opt.value === topic) opt.selected = true;
+    });
+  }
+
+  // Send without leaving the page (FormSubmit's AJAX endpoint), and show a message
+  var button = form.querySelector('button[type="submit"]');
+  var fallback = ' Please email us at <a href="mailto:peterbyrnetanzania@gmail.com">peterbyrnetanzania@gmail.com</a>.';
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    // FormSubmit rejects pages opened straight from the computer (file://), so say so when previewing locally
+    if (window.location.protocol === 'file:') {
+      status.textContent = 'The form only works on the published website, not on a page opened from your computer.';
+      return;
+    }
+    var data = {};
+    new FormData(form).forEach(function (value, key) { data[key] = value; });
+    if (data._honey) return;                       // spam bot filled the hidden field
+    var topicSelect = form.querySelector('#cf-topic');
+    data._subject = 'Website enquiry: ' + topicSelect.options[topicSelect.selectedIndex].text;
+    var endpoint = form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/');
+    button.disabled = true;                        // stop double-clicks sending twice
+    status.textContent = 'Sending…';
+    var slow = setTimeout(function () { status.textContent = 'Still sending, please wait…'; }, 8000);
+    fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    })
+      .then(function (response) {
+        return response.json().then(function (reply) {
+          if (response.ok && String(reply.success) !== 'false') {
+            form.reset();
+            status.textContent = 'Thank you, your message has been sent. We will reply as soon as we can.';
+          } else if (/activat/i.test(reply.message || '')) {
+            // First use only: FormSubmit has emailed an "Activate Form" link to the receiving address
+            status.innerHTML = 'Our contact form is being set up, so this message was not delivered.' + fallback;
+          } else {
+            throw new Error(reply.message || 'send failed');
+          }
+        });
+      })
+      .catch(function (err) {
+        console.warn('Contact form:', err.message);
+        status.innerHTML = 'Sorry, your message could not be sent.' + fallback;
+      })
+      .then(function () { clearTimeout(slow); button.disabled = false; });
+  });
+})();
+</script>
+```
+:::
+
+::: {.contact-details}
+[Find us]{.eyebrow}
+
+### Zanzibar Flowers
+
+Kiwengwa, North Zanzibar, Tanzania
+
+Phone: [+255 777 474 911](tel:+255777474911)\
+Email: [peterbyrnetanzania@gmail.com](mailto:peterbyrnetanzania@gmail.com)
+
+### Kinasi, Mafia Island
+
+Our boutique hotel on Mafia Island.
+
+[kinasilodge.com](https://kinasilodge.com/)
+
+### Zanzibar Travel Services
+
+Our sister company for tours and airport and island transfers.
+:::
+:::
+:::

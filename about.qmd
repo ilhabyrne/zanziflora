@@ -1,0 +1,88 @@
+---
+title: "About us"
+subtitle: "Horticulture & conservation in North Zanzibar since 2005"
+title-block-banner: images/farm-aerial.jpg
+description: "The story of Zanzibar Flowers (Zanziflora): founded in 2005 to protect a unique coastal forest at Kiwengwa, North Zanzibar, and now a horticulture, landscaping, agro-forestry and eco-tourism enterprise."
+---
+
+<!-- TODO: the brochure gives 2005 as the founding year but also says biodiversity
+     conservation work began in 2003. Confirm which year to use here and in the facts row. -->
+
+::: {.band .narrow}
+[Our story]{.eyebrow}
+
+## Founded to protect a forest
+
+Zanzibar Flowers Limited, known locally as **Zanziflora** (now our trademark), was established in 2005 as a partnership between a foreign investor and local partners. Its purpose was specific: to stop the loss of a unique natural forest.
+
+From that conservation beginning, we have grown into landscape design and installation, greenhouse horticulture, agro-forestry and eco-tourism.
+:::
+
+::: {.band .band-mint}
+::: {.facts}
+::: {}
+[2005]{.fact-num}
+[Established]{.fact-label}
+:::
+
+::: {}
+[62 ha]{.fact-num}
+[Farm overlooking the Indian Ocean]{.fact-label}
+:::
+
+::: {}
+[35 ha]{.fact-num}
+[Native coastal forest]{.fact-label}
+:::
+:::
+:::
+
+::: {.band}
+::: {.split}
+::: {}
+[The farm]{.eyebrow}
+
+## Between the forest and the ocean
+
+Our 62-hectare farm at Kiwengwa, North Zanzibar, overlooks the Indian Ocean. More than half of it, 35 hectares, is native coastal forest recognised by the IUCN, part of the Coastal Forests of Eastern Africa biodiversity hotspot.
+
+Around the forest are our plant nursery and greenhouses and fruit and spice trees planted in every free space. Our Farmers Centre is coming soon.
+:::
+
+![](images/between-ocean-and-forest.jpg){fig-alt="View over the native coastal forest towards the Indian Ocean"}
+:::
+:::
+
+::: {.band .band-sage}
+::: {.narrow-head .center}
+[How we work]{.eyebrow}
+
+## Growing value, sustainably
+:::
+
+::: {.cards}
+::: {.zf-card}
+### Research & training
+
+We invest in research, training and local capacity so that the farm keeps getting more efficient and makes the most of its resources.
+:::
+
+::: {.zf-card}
+### Sustainability first
+
+Much of that progress comes from better sustainability and energy economy: organic growing, solar power and careful use of land and waste.
+:::
+
+::: {.zf-card}
+### With local communities
+
+We work with local out-growers, with community members who hold traditional plant knowledge, and with the Forestry Department of the Government of Zanzibar.
+:::
+:::
+:::
+
+::: {.band .narrow .center}
+## Explore what we do
+
+[Our team](team.qmd){.btn-outline} &nbsp; [Services & products](services.qmd){.btn-outline} &nbsp; [Sustainability](sustainability.qmd){.btn-outline}
+:::

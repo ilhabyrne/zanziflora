@@ -1,0 +1,46 @@
+---
+title: "Gallery"
+subtitle: "Life on the farm and in the forest"
+title-block-banner: "#2e5a3f"
+description: "Photos from Zanzibar Flowers (Zanziflora) at Kiwengwa, North Zanzibar: the native coastal forest and its wildlife, the farm, the gardens and our accommodation."
+lightbox:
+  match: auto     # every photo on this page opens full-size when clicked
+  effect: fade
+  loop: true
+---
+
+<!-- ===== PHOTO GALLERY =====
+     To add a photo: put it in images/ (about 1600 px on the long side is plenty), then add a
+     line below in the same format, with a blank line between photos. Order = top-to-bottom,
+     column by column. group="gallery" lets visitors arrow through all photos in the viewer.
+     fig-alt is a short description for screen readers. -->
+
+::: {.band}
+::: {.photo-grid}
+![](images/monkey2-gallery.jpg){group="gallery" fig-alt="A monkey climbing through the leaves of the forest canopy"}
+
+![](images/vanilla-vine.jpg){group="gallery" fig-alt="A vanilla vine climbing a tree trunk"}
+
+![](images/between-ocean-and-forest.jpg){group="gallery" fig-alt="View over the native coastal forest towards the Indian Ocean"}
+
+![](images/house-verandah.jpg){group="gallery" fig-alt="A deck chair on the verandah of Colobus House"}
+
+![](images/monkey-gallery.jpg){group="gallery" fig-alt="A monkey sitting on a branch high in a tree"}
+
+![](images/flowers-foliage-herbs.jpg){group="gallery" fig-alt="A flowering shrub covered in white blossoms"}
+
+![](images/accommodation-tile.jpg){group="gallery" fig-alt="Palm fronds in front of a terracotta wall and window"}
+
+![](images/monkey1-gallery.jpg){group="gallery" fig-alt="A monkey standing on a branch in dappled light"}
+
+![](images/plants-for-every-garden.jpg){group="gallery" fig-alt="Succulents and groundcover plants in a planter"}
+
+![](images/conservation-eco-tourism.jpg){group="gallery" fig-alt="A monkey looking out from the forest canopy"}
+
+![](images/tree-creeper.jpg){group="gallery" fig-alt="A climbing plant growing up a tree trunk"}
+
+![](images/our-team-header.jpg){group="gallery" fig-alt="A monkey high in a tree among green leaves"}
+
+![](images/our-services-header.jpg){group="gallery" fig-alt="Glossy tropical foliage in the shade"}
+:::
+:::

@@ -1,0 +1,87 @@
+---
+pagetitle: "Zanzibar Flowers | Horticulture & conservation in North Zanzibar"
+description: "Zanzibar Flowers (Zanziflora) is a horticulture and conservation enterprise on a 62-hectare farm at Kiwengwa, North Zanzibar, that protects 35 hectares of native coastal forest."
+---
+
+<!-- ===== HERO: change the photo in the style="background-image: ..." line ===== -->
+
+```{=html}
+<header class="hero quarto-title-block" style="background-image: url('images/hero-bougainvillea.jpg');">
+  <div class="hero-inner">
+    <p class="hero-place">Kiwengwa &middot; North Zanzibar &middot; Tanzania</p>
+    <h1>Zanzibar Flowers</h1>
+    <p class="hero-tagline">horticulture<span class="sep">|</span>conservation<span class="sep">|</span><span class="nowrap">eco-tourism</span></p>
+  </div>
+  <a class="scroll-cue" href="#welcome">Scroll</a>
+</header>
+```
+
+<!-- ===== WELCOME ===== -->
+
+::: {#welcome .band .narrow .center}
+![](images/logo-zanziflora.png){.welcome-logo fig-alt="Zanziflora, Zanzibar Island logo"}
+
+[Welcome to Zanziflora]{.eyebrow}
+
+## A horticulture & conservation enterprise on Zanzibar's north-east coast
+
+Our 62-hectare farm at Kiwengwa overlooks the Indian Ocean and includes 35 hectares of native coastal forest. Known locally as Zanziflora, we grow flowers, landscape plants, spices and herbs organically, protect the forest, and work alongside the communities around us.
+
+[About us](about.qmd){.btn-outline}
+:::
+
+<!-- ===== TILES: one per section. Swap the img src to change a photo =====
+     To show a logo instead of a photo, add the class "tile-logo", e.g. class="tile tile-logo". -->
+
+::: {.band .tight-top}
+```{=html}
+<div class="tiles">
+  <a class="tile" href="about.html">
+    <img src="images/farm-aerial.jpg" alt="Aerial view of the Zanzibar Flowers farm, greenhouses and coastal forest">
+    <span class="tile-label"><small>Our story</small>About us</span>
+  </a>
+  <a class="tile" href="services.html">
+    <img src="images/landscape-borders.jpg" alt="Tropical garden borders planted by Zanzibar Flowers">
+    <span class="tile-label"><small>Landscaping, plants &amp; produce</small>Services &amp; products</span>
+  </a>
+  <a class="tile" href="sustainability.html">
+    <img src="images/avocados.jpg" alt="Avocados growing on the farm">
+    <span class="tile-label"><small>Forest, farm &amp; climate</small>Sustainability</span>
+  </a>
+  <a class="tile" href="accommodation.html">
+    <img src="images/accommodation-tile.jpg" alt="Palm fronds in front of a terracotta wall and window on the farm">
+    <span class="tile-label"><small>Stay on the farm</small>Accommodation</span>
+  </a>
+</div>
+```
+:::
+
+<!-- ===== FRESH YA SHAMBA ===== -->
+
+::: {.band .band-forest .narrow .center}
+[Fresh ya Shamba]{.script}
+
+[Fresh from the field]{.eyebrow}
+
+Fresh flowers, foliage and herbs every day from our own nursery and greenhouses. Coming soon: our Farmers Centre, where local out-growers will be able to sell their surplus.
+
+[Services & products](services.qmd){.btn-outline}
+:::
+
+<!-- ===== VANILLA TEASER ===== -->
+
+::: {.band .band-mint}
+::: {.split}
+::: {}
+[Coming soon]{.badge-soon}
+
+## Zanzibar vanilla
+
+Our organic vanilla vines are planted and growing, and we expect our first crop soon. The project brings together our own plantation and local out-growers, using agro-forestry to add farm income and protect the neighbouring forest reserve.
+
+[About the vanilla project](services.qmd#vanilla){.btn-outline}
+:::
+
+![](images/vanilla-vine.jpg){.tall fig-alt="A vanilla vine climbing a tree trunk on the farm"}
+:::
+:::

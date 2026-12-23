@@ -1,0 +1,608 @@
+/*-- scss:defaults --*/
+
+// ============================================================
+// EDITABLE SETTINGS — colours and fonts
+// (fonts are loaded in _head.html)
+// ============================================================
+$forest-deep: #1e3a2b;   // deep forest green — main brand colour (footer, dark bands, headings)
+$forest:      #2e5a3f;   // mid forest green — buttons, links
+$leaf:        #3f6e37;   // leaf green — labels, highlights, "coming soon"
+$leaf-light:  #b9d8a8;   // light leaf — labels and hovers on dark green
+$sage:        #adb49c;   // logo sage — card borders, tile backgrounds
+$sage-dark:   #939b80;   // logo arch green
+$mint:        #e4f0e2;   // pale green band
+$sage-pale:   #edf3e7;   // second pale green band
+$lime-pale:   #f0f2dd;   // pale yellow-green band (vanilla section)
+$page-bg:     #f8faf5;   // page background (green-tinted white)
+$ink:         #33423a;   // body text (dark green-grey)
+
+$font-serif:  "Cormorant Garamond", Garamond, Georgia, serif;   // headings
+$font-sans:   "Montserrat", "Helvetica Neue", Arial, sans-serif; // body, menus, labels
+$font-script: "Allura", cursive;                                 // brand accent only
+
+$content-width: 1140px;   // max width of page sections
+$narrow-width:  760px;    // max width of text-only sections
+
+// ---- Bootstrap / Quarto variables (no need to edit) ----
+$body-bg: $page-bg;
+$body-color: $ink;
+$primary: $forest-deep;
+$link-color: $forest;
+$link-hover-color: $leaf;
+$font-family-sans-serif: $font-sans;
+$headings-font-family: $font-serif;
+$headings-color: $forest-deep;
+$headings-font-weight: 500;
+$navbar-bg: $page-bg;
+$navbar-fg: $forest-deep;
+$navbar-hl: $leaf;
+$border-radius: 0;
+
+/*-- scss:rules --*/
+
+// ============================================================
+// Base typography
+// ============================================================
+body {
+  font-weight: 300;
+  font-size: 1.02rem;
+  line-height: 1.85;
+  overflow-x: hidden;
+}
+h1, h2, h3, h4 { font-family: $font-serif; letter-spacing: 0.01em; line-height: 1.15; }
+h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); margin-top: 0; margin-bottom: 1.25rem; border-bottom: none; padding-bottom: 0; }
+h3 { font-size: 1.65rem; margin-bottom: 0.75rem; }
+strong { font-weight: 600; }
+a { text-decoration: none; }
+
+// Small spaced capitals above headings, e.g. [Our story]{.eyebrow}
+.eyebrow {
+  display: block;
+  font-family: $font-sans;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: $leaf;
+  margin-bottom: 0.6rem;
+}
+
+// Handwritten brand accent, e.g. [Fresh ya Shamba]{.script}
+.script {
+  display: block;
+  font-family: $font-script;
+  font-size: clamp(3.2rem, 8vw, 5.2rem);
+  line-height: 1.05;
+  margin-bottom: 0.5rem;
+}
+
+// Short lead paragraph
+.lead { font-size: 1.15rem; font-weight: 300; }
+
+// ============================================================
+// Navbar
+// ============================================================
+.navbar {
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid rgba($forest-deep, 0.1);
+}
+.navbar-title {
+  font-family: $font-serif;
+  font-size: 1.65rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.navbar .nav-link {
+  font-family: $font-sans;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+@media (min-width: 992px) {
+  .navbar .nav-link { padding-left: 1rem !important; padding-right: 1rem !important; }
+}
+@media (max-width: 575px) {
+  .navbar-title { font-size: 1.25rem; }
+}
+.navbar .nav-link { white-space: nowrap; }
+// Laptop widths (1200–1399 px): tighten the menu so all seven links fit beside the full name
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .navbar .nav-link { padding-left: 0.6rem !important; padding-right: 0.6rem !important; letter-spacing: 0.14em; }
+  .navbar-title { font-size: 1.5rem; }
+}
+@media (min-width: 1200px) {
+  .navbar-brand-container { flex-shrink: 0; max-width: none !important; }
+}
+.navbar-brand .navbar-logo { flex-shrink: 0; }
+
+// ============================================================
+// Buttons — [Text](page.qmd){.btn-outline}
+// ============================================================
+.btn-outline {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.95rem 2.3rem;
+  font-family: $font-sans;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: $forest-deep;
+  border: 1px solid $forest-deep;
+  transition: background 0.3s ease, color 0.3s ease;
+  &:hover { background: $forest-deep; color: #fff; }
+}
+
+// ============================================================
+// Home hero (full screen photo)
+// ============================================================
+.hero {
+  position: relative;
+  min-height: calc(100vh - 74px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  background-size: cover;
+  background-position: center 40%;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba($forest-deep, 0.35), rgba($forest-deep, 0.6));
+  }
+}
+.hero-inner { position: relative; z-index: 1; padding: 2rem 1.5rem; }
+.hero h1 {
+  color: #fff;
+  font-size: clamp(2.5rem, 9vw, 6.5rem);
+  font-weight: 500;
+  line-height: 1;
+  margin: 0.4rem 0 1.2rem;
+}
+.hero-place, .hero-tagline {
+  font-family: $font-sans;
+  text-transform: uppercase;
+  margin: 0;
+}
+.hero-place   { font-size: 0.72rem; letter-spacing: 0.4em; opacity: 0.9; }
+.hero-tagline { font-size: 0.85rem; letter-spacing: 0.32em; }
+.hero-tagline .sep { opacity: 0.6; margin: 0 0.6em; }
+.nowrap { white-space: nowrap; }
+@media (max-width: 575px) {
+  .hero-place   { font-size: 0.64rem; letter-spacing: 0.2em; }
+  .hero-tagline { font-size: 0.64rem; letter-spacing: 0.14em; }
+  .hero-tagline .sep { margin: 0 0.35em; }
+}
+.scroll-cue {
+  position: absolute;
+  bottom: 1.75rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  font-family: $font-sans;
+  font-size: 0.65rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: #fff !important;
+  &::after {
+    content: "";
+    display: block;
+    width: 1px;
+    height: 42px;
+    margin: 0.6rem auto 0;
+    background: #fff;
+  }
+}
+
+// ============================================================
+// Inner page banner (set with title-block-banner: in each page's YAML)
+// ============================================================
+#title-block-header.quarto-title-block.default .quarto-title-banner {
+  position: relative;
+  min-height: 52vh;
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 0;
+  padding: 0;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba($forest-deep, 0.15), rgba($forest-deep, 0.7));
+  }
+  .quarto-title {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: $content-width;
+    margin: 0 auto;
+    padding: 0 1.5rem 3.5rem;
+  }
+  .title {
+    color: #fff;
+    font-size: clamp(2.8rem, 6vw, 4.6rem);
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+  }
+  .subtitle {
+    color: #fff;
+    font-family: $font-sans;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    padding-top: 0;
+  }
+}
+// The page description is used for search engines, not shown in the banner
+#title-block-header .description,
+#title-block-header .quarto-title-meta { display: none; }
+
+// ============================================================
+// Page sections — ::: {.band} ... :::
+// Add .narrow (text only), .center, and a colour: .band-mint / .band-sage / .band-vanilla / .band-forest
+// ============================================================
+// (#quarto-content is included so these beat Quarto's default padding rule)
+#quarto-content > .band, .band { padding: clamp(3.5rem, 8vw, 6.5rem) 1.5rem; }
+#quarto-content > .band.tight-top, .band.tight-top { padding-top: 0; }
+.band > * { max-width: $content-width; margin-left: auto; margin-right: auto; }
+.band.narrow > * { max-width: $narrow-width; }
+.center { text-align: center; }
+.band > .narrow-head { max-width: $narrow-width; margin-bottom: 2.5rem; }
+.band-mint  { background: $mint; }
+.band-sage { background: $sage-pale; }
+.band-vanilla { background: $lime-pale; }
+.band-forest  {
+  background: $forest-deep;
+  color: rgba(#fff, 0.85);
+  h2, h3, .script { color: #fff; }
+  .eyebrow { color: $leaf-light; }
+  .btn-outline { color: #fff; border-color: #fff; &:hover { background: #fff; color: $forest-deep; } }
+}
+
+// ============================================================
+// Text + image side by side — ::: {.split} (add .reverse to flip)
+// ============================================================
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+.split img, .split .img-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.split p:has(> img) { margin: 0; }
+@media (min-width: 768px) {
+  .split.reverse > :first-child { order: 2; }
+}
+@media (max-width: 767px) {
+  .split { grid-template-columns: 1fr; }
+}
+
+// Stand-in for photos not yet supplied
+.img-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  padding: 1.5rem;
+  text-align: center;
+  font-family: $font-sans;
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba($forest-deep, 0.55);
+  background: repeating-linear-gradient(135deg, $sage-pale, $sage-pale 14px, darken($sage-pale, 3%) 14px, darken($sage-pale, 3%) 28px);
+  border: 1px dashed rgba($forest-deep, 0.25);
+}
+
+// ============================================================
+// Home page tiles (links to each section)
+// ============================================================
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+@media (max-width: 767px) { .tiles { grid-template-columns: 1fr; } }
+.tile {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: $sage;
+  color: #fff !important;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.9s ease;
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba($forest-deep, 0.72), rgba($forest-deep, 0.05) 65%);
+    transition: background 0.4s ease;
+  }
+  &:hover img { transform: scale(1.05); }
+  &:hover::after { background: linear-gradient(to top, rgba($forest-deep, 0.8), rgba($forest-deep, 0.2) 65%); }
+  &.tile-placeholder { background: linear-gradient(135deg, $leaf, $forest-deep); }
+}
+.tile-label {
+  position: absolute;
+  left: 1.75rem;
+  bottom: 1.5rem;
+  z-index: 1;
+  font-family: $font-serif;
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  line-height: 1.1;
+  small {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-family: $font-sans;
+    font-size: 0.66rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    opacity: 0.85;
+  }
+}
+
+// ============================================================
+// Cards — ::: {.cards} containing ::: {.zf-card} blocks
+// ============================================================
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.zf-card {
+  background: #fff;
+  padding: 2.25rem 2rem 1.75rem;
+  border-top: 3px solid $sage;
+  h3 { margin-top: 0; }
+  p:last-child { margin-bottom: 0; }
+}
+.band-mint .zf-card { border-top-color: $forest; }
+
+// Status labels, e.g. [Coming soon]{.badge-soon}
+.badge-soon, .badge-ready, .badge-info {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.9rem;
+  font-family: $font-sans;
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #fff;
+}
+.badge-soon  { background: transparent; color: $leaf; border: 1px solid $leaf; }
+.badge-ready { background: $forest; }
+.badge-info  { background: $forest-deep; }
+
+// ============================================================
+// Key facts row (About page)
+// ============================================================
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  text-align: center;
+}
+@media (max-width: 575px) { .facts { grid-template-columns: 1fr; } }
+.fact-num {
+  display: block;
+  font-family: $font-serif;
+  font-size: clamp(3rem, 6vw, 4.2rem);
+  line-height: 1;
+  color: $forest-deep;
+}
+.fact-label {
+  display: block;
+  margin-top: 0.6rem;
+  font-family: $font-sans;
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+// Small image row (Services page)
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+  img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+  p { margin: 0; }
+}
+@media (max-width: 575px) { .gallery { grid-template-columns: 1fr; } }
+
+// Taller frame for portrait photos in a split, e.g. ![](images/x.jpg){.tall}
+.split img.tall { aspect-ratio: 4 / 5; }
+
+// Gallery page: masonry-style columns that keep each photo's own shape
+.photo-grid {
+  columns: 3 260px;
+  column-gap: 1rem;
+  p, figure { margin: 0 0 1rem; break-inside: avoid; }
+  a { display: block; cursor: zoom-in; overflow: hidden; }
+  img { display: block; width: 100%; height: auto; transition: transform 0.4s ease, opacity 0.4s ease; }
+  a:hover img { transform: scale(1.03); opacity: 0.92; }
+}
+
+// ============================================================
+// Footer (content in _footer.html)
+// ============================================================
+.zf-footer a, .contact-details a { overflow-wrap: anywhere; }   // long email address wraps on phones
+#quarto-content > .zf-footer, .zf-footer {
+  background: $forest-deep;
+  color: rgba(#fff, 0.75);
+  font-size: 0.9rem;
+  padding: 4.5rem 1.5rem 2rem;
+  a { color: rgba(#fff, 0.85); &:hover { color: $leaf-light; } }
+  h4 {
+    font-family: $font-sans;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 1rem;
+  }
+  ul { list-style: none; padding: 0; margin: 0; line-height: 2.1; }
+}
+.zf-footer-inner {
+  max-width: $content-width;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 2.5rem;
+}
+@media (max-width: 767px) { .zf-footer-inner { grid-template-columns: 1fr; } }
+.zf-footer-brand {
+  font-family: $font-serif;
+  font-size: 2rem;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+}
+.zf-footer-base {
+  max-width: $content-width;
+  margin: 3.5rem auto 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(#fff, 0.15);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+.todo { font-style: italic; opacity: 0.6; }
+
+// ============================================================
+// Team page — ::: {.team} containing ::: {.team-member} blocks
+// ============================================================
+.team {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+.team-member {
+  background: #fff;
+  padding: 2.75rem 2rem 2.25rem;
+  text-align: center;
+  border-top: 3px solid $sage;
+  h3 { margin: 0 0 0.4rem; }
+  p:last-child { margin-bottom: 0; }
+}
+// Initials circle, used until a photo is added: [PB]{.avatar}
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 0.5rem;
+  border-radius: 50%;
+  background: $mint;
+  color: $forest;
+  font-family: $font-serif;
+  font-size: 2.4rem;
+  letter-spacing: 0.04em;
+}
+// Round team photo: ![](images/team-name.jpg){.team-photo fig-alt="Name"}
+.team-photo {
+  display: block;
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 0.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.role {
+  display: block;
+  margin-bottom: 1rem;
+  font-family: $font-sans;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: $leaf;
+}
+
+// ============================================================
+// Contact page form
+// ============================================================
+.split.contact-split { grid-template-columns: 1.5fr 1fr; align-items: start; }
+@media (max-width: 767px) { .split.contact-split { grid-template-columns: 1fr; } }
+.zf-form {
+  display: grid;
+  gap: 1.15rem;
+  margin-top: 1.5rem;
+  label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-family: $font-sans;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $forest-deep;
+  }
+  .optional { text-transform: none; letter-spacing: 0; font-weight: 300; color: $ink; }
+  input, select, textarea {
+    width: 100%;
+    padding: 0.8rem 0.9rem;
+    font-family: $font-sans;
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: $ink;
+    background: #fff;
+    border: 1px solid rgba($forest-deep, 0.25);
+    border-radius: 0;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    &:focus { outline: none; border-color: $leaf; box-shadow: 0 0 0 3px rgba($leaf, 0.18); }
+  }
+  textarea { resize: vertical; }
+  button.btn-outline { justify-self: start; margin-top: 0.25rem; background: transparent; cursor: pointer; }
+}
+.zf-form-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.15rem;
+}
+@media (max-width: 575px) { .zf-form-pair { grid-template-columns: 1fr; } }
+.zf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.zf-form-status { margin: 0; min-height: 1.5em; font-weight: 500; color: $forest; }
+.zf-form-note { margin: 0; font-size: 0.85rem; opacity: 0.8; }
+.contact-details {
+  padding: 2.25rem 2rem;
+  background: $mint;
+  h3 { font-size: 1.5rem; margin-bottom: 0.4rem; }
+  h3:not(:first-of-type) { margin-top: 2rem; }
+  p { margin-bottom: 0.5rem; }
+}
+
+// ============================================================
+// Logos
+// ============================================================
+.navbar-brand .navbar-logo { max-height: 46px; margin-right: 0.65rem; }
+@media (max-width: 575px) {
+  .navbar-brand .navbar-logo { max-height: 34px; margin-right: 0.5rem; }
+  .navbar-brand-container { max-width: calc(100% - 64px) !important; }
+}
+// Home page logo above the welcome text
+.welcome-logo { display: block; width: 180px; height: auto; margin: 0 auto 2rem; }
+// Square logo in place of a photo (Accommodation page)
+.split img.logo-tile { aspect-ratio: 1 / 1; object-fit: contain; max-width: 440px; margin: 0 auto; display: block; }
+// Home tile showing a logo instead of a photo
+.tile.tile-logo { background: $sage; }
+.tile.tile-logo img { object-fit: contain; padding: 0.75rem 0.75rem 3.5rem; }

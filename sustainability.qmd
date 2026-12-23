@@ -1,0 +1,91 @@
+---
+title: "Sustainability"
+subtitle: "Conservation is where we started, and it shapes how we work"
+# TODO: replace the colour with a photo when available, e.g. title-block-banner: images/forest.jpg
+title-block-banner: "#1e3a2b"
+description: "How Zanzibar Flowers conserves the Mchekeni Cliffs coastal forest, uses agro-forestry against climate change, farms organically, and keeps a climate-friendly footprint."
+---
+
+<!-- ===== CONSERVATION ===== -->
+
+::: {.band}
+::: {.split}
+::: {}
+[Where we began]{.eyebrow}
+
+## Conservation & eco-tourism
+
+Our company began as a conservation project protecting the **Mchekeni Cliffs Coastal High Forest**. Today we conserve the forest and use it sustainably: for education, for eco-tourism, for propagating spice and medicinal plants, and as a seed bank for the native forest species raised in our nursery.
+
+We work in partnership with the Forestry Department of the Government of Zanzibar and with local community members whose traditional knowledge of these plants guides our work.
+:::
+
+::: {.img-placeholder}
+Photo coming soon: forest conservation & eco-tourism
+:::
+:::
+:::
+
+<!-- ===== AGRO-FORESTRY ===== -->
+
+::: {.band .band-mint}
+::: {.split .reverse}
+::: {}
+[Climate change mitigation & adaptation]{.eyebrow}
+
+## Agro-forestry
+
+The effects of climate change are clear across the islands and the Tanzanian coastal belt. Our large-scale out-grower and plantation project for organic vanilla uses agro-forestry to help stop the steady encroachment on the Matemwe–Kiwengwa–Pongwe Forest Reserve.
+
+The project adds farm income without disturbing existing farming systems. By combining climate-adapted vegetables with agro-forestry, it helps secure food and income for local farmers and supports climate change mitigation.
+
+[The vanilla project](services.qmd#vanilla){.btn-outline}
+:::
+
+![](images/tree-creeper.jpg){fig-alt="A climbing plant growing up a tree trunk in the forest"}
+:::
+:::
+
+<!-- ===== PRINCIPLES ===== -->
+
+::: {.band}
+::: {.narrow-head .center}
+[How we farm]{.eyebrow}
+
+## Our principles
+:::
+
+::: {.cards}
+::: {.zf-card}
+### Organic & permaculture
+
+Organic-only production and chemical-free pest control. Free-range laying hens supply manure for our compost, sheep act as our lawnmowers, and every free space is planted with useful fruit and spice trees.
+:::
+
+::: {.zf-card}
+### Climate-friendly footprint
+
+We reduce our footprint through solar power, building design and construction, farming practice and land use, and by composting bio-waste from local hotels into fertiliser.
+:::
+
+::: {.zf-card}
+### Fair trade
+
+We subscribe to Fair Trade principles and to the manifesto of the Sustainable Vanilla Initiative for the international vanilla trade.
+:::
+
+::: {.zf-card}
+### Local communities
+
+We invest in training and local capacity wherever we can make a difference. Our Farmers Centre (coming soon) will give local out-growers a daily market for their surplus.
+:::
+:::
+:::
+
+::: {.band .band-sage .narrow .center}
+[Visit us]{.script}
+
+Stay on a working organic farm in North Zanzibar.
+
+[Accommodation](accommodation.qmd){.btn-outline}
+:::

@@ -1,0 +1,57 @@
+---
+title: "Our team"
+subtitle: "The people behind Zanzibar Flowers"
+title-block-banner: images/our-team-header.jpg
+description: "Meet the Zanzibar Flowers team, including Director and agricultural economist Peter Byrne and Team Lead Shebani."
+---
+
+::: {.band .narrow .center}
+Zanzibar Flowers began as a partnership between a foreign investor and local partners. Today our team works alongside local out-growers and community members whose traditional knowledge of the forest's plants guides our work.
+:::
+
+<!-- ===== TEAM CARDS =====
+     To add a photo: put it in images/ and replace the [XX]{.avatar} line with
+     ![](images/team-name.jpg){.team-photo fig-alt="Name"}
+     To add a bio: write 2–3 sentences under the role line. -->
+
+::: {.band .tight-top}
+::: {.team}
+::: {.team-member}
+[PB]{.avatar}
+
+### Peter Byrne
+
+[Director & Agricultural Economist]{.role}
+
+<!-- TODO: add a short bio and photo -->
+:::
+
+::: {.team-member}
+[S]{.avatar}
+
+### Shebani
+
+[Team Lead]{.role}
+
+<!-- TODO: add a short bio and photo (and surname if wanted) -->
+:::
+
+::: {.team-member}
+[IB]{.avatar}
+
+### Ilha Byrne
+
+[Website Designer & Evolutionary Geneticist]{.role}
+
+<!-- TODO: add a short bio and photo -->
+
+[ilhabyrne.github.io](https://ilhabyrne.github.io)
+:::
+:::
+:::
+
+::: {.band .band-mint .narrow .center}
+More team profiles coming soon.
+
+[Contact us](contact.qmd){.btn-outline}
+:::

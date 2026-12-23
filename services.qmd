@@ -1,0 +1,138 @@
+---
+title: "Services & products"
+subtitle: "Landscaping, plants and fresh produce, grown organically"
+title-block-banner: images/our-services-header.jpg
+description: "Landscape design and installation, nursery plants, fresh flowers, foliage and herbs, the Farmers Centre, processing, and organic Zanzibar vanilla (coming soon) from Zanzibar Flowers."
+---
+
+::: {.band .narrow .center}
+::: {.lead}
+Everything we offer comes from the same farm, the same organic methods and the same partnerships with local growers: from landscape design to fresh flowers, foliage and herbs every day.
+:::
+:::
+
+<!-- ===== LANDSCAPING ===== -->
+
+::: {.band .tight-top}
+::: {.split}
+::: {}
+[Landscaping]{.eyebrow}
+
+## Landscape design & installation
+
+We design and install gardens and landscapes tailored to each client, and respond quickly when plans change. Our aim is to be the best partner our clients can have: efficient, quality service, going the extra mile.
+
+We also source specialised machinery and tools so clients can look after their own gardens, and give advice and training wherever it makes a difference.
+:::
+
+![](images/landscape-borders.jpg){fig-alt="Garden borders of coloured foliage and yellow flowers"}
+:::
+
+::: {.gallery}
+![](images/landscape-water-garden.jpg){fig-alt="Water garden with palms by the sea"}
+
+![](images/landscape-garden.jpg){fig-alt="Lawn and planted borders at a hotel"}
+
+![](images/landscape-groundcover.jpg){fig-alt="Red groundcover planting beside a path"}
+:::
+:::
+
+<!-- ===== NURSERY ===== -->
+
+::: {.band .band-mint}
+::: {.split .reverse}
+::: {}
+[Nursery & greenhouses]{.eyebrow}
+
+## Plants for every garden
+
+We run our own plant nursery and growing greenhouses for landscape plants, spices and herbs. The nursery also raises native coastal-forest species from seed collected in our own forest.
+:::
+
+::: {.img-placeholder}
+Photo coming soon: nursery & greenhouses
+:::
+:::
+:::
+
+<!-- ===== FRESH PRODUCE ===== -->
+
+::: {.band}
+::: {.split}
+::: {}
+[Fresh ya Shamba: fresh from the field]{.eyebrow}
+
+## Flowers, foliage & herbs
+
+We supply fresh flowers, foliage and herbs every day, grown in our own greenhouses. Once our Farmers Centre opens, local out-growers will also be able to sell us their surplus there.
+:::
+
+![](images/flowers-foliage-herbs.jpg){fig-alt="A flowering shrub covered in white blossoms"}
+:::
+:::
+
+<!-- ===== FARMERS CENTRE ===== -->
+
+::: {#farmers-centre .band .band-sage}
+::: {.split .reverse}
+::: {}
+[Coming soon]{.badge-soon}
+
+[Farmers Centre]{.eyebrow}
+
+## A one-stop shop for growers
+
+Our Farmers Centre will offer fresh horticultural produce all year round, including surplus brought in daily by local out-growers. It will also be a one-stop source of horticultural inputs: durable farm and garden equipment, selected climate-adapted vegetable and herb seeds, and organic-certified pest control products.
+
+A specialist delicatessen section will serve Zanzibar's growing local market for speciality foods.
+:::
+
+![](images/avocados.jpg){fig-alt="Avocados ripening on the tree"}
+:::
+:::
+
+<!-- ===== PROCESSING ===== -->
+
+::: {.band}
+::: {.split}
+::: {}
+[Processing & micro-manufacturing]{.eyebrow}
+
+## Adding value on the farm
+
+We process and manufacture extracts, beverages and water, making full use of our installed capacity in one integrated operation. This adds value to our horticultural products, reduces waste and spreads our income across more products.
+
+Our processing and production also supply our boutique hotel, **Kinasi**, on Mafia Island.
+
+<!-- TODO: check this sentence describes the link with Kinasi correctly -->
+
+[Visit Kinasi](https://kinasilodge.com/){.btn-outline}
+:::
+
+::: {.img-placeholder}
+Photo coming soon: processing & products
+:::
+:::
+:::
+
+<!-- ===== VANILLA (coming soon) ===== -->
+
+::: {#vanilla .band .band-vanilla}
+::: {.split .reverse}
+::: {}
+[Coming soon]{.badge-soon}
+
+## Organic Zanzibar vanilla
+
+Our vanilla vines are planted and growing, and we expect our first crop soon.
+
+The project combines our own plantation with a network of local out-growers. It uses agro-forestry and climate-adapted vegetables to add farm income without disturbing existing farming systems, and to help protect the neighbouring forest reserve.
+
+We follow Fair Trade principles and the manifesto of the Sustainable Vanilla Initiative.
+
+[Enquire about vanilla](contact.html?topic=vanilla){.btn-outline}
+:::
+
+![](images/vanilla-vine.jpg){.tall fig-alt="A vanilla vine climbing a tree trunk on the farm"}
+:::
+:::

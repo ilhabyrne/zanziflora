@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Quarto
+/.quarto/
+**/*.quarto_ipynb
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+
+# Original logo/photo archives (extracted copies live in images/)
+*.zip
+
+# Full-size original photos in the project root (web-sized copies live in images/)
+/*.JPG
+/*.jpeg
