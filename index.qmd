@@ -63,25 +63,7 @@ Our 62-hectare farm at Kiwengwa overlooks the Indian Ocean and includes 35 hecta
 
 [Fresh from the field]{.eyebrow}
 
-Fresh flowers, foliage and herbs every day from our own nursery and greenhouses. Coming soon: our Farmers Centre, where local out-growers will be able to sell their surplus.
+Fresh flowers, foliage and herbs every day from our own nursery and greenhouses. Coming soon: our Farmers Centre, where local out-growers will be able to sell their surplus, and organically-grown vanilla.
 
 [Services & products](services.qmd){.btn-outline}
-:::
-
-<!-- ===== VANILLA TEASER ===== -->
-
-::: {.band .band-mint}
-::: {.split}
-::: {}
-[Coming soon]{.badge-soon}
-
-## Zanzibar vanilla
-
-Our organic vanilla vines are planted and growing, and we expect our first crop soon. The project brings together our own plantation and local out-growers, using agro-forestry to add farm income and protect the neighbouring forest reserve.
-
-[About the vanilla project](services.qmd#vanilla){.btn-outline}
-:::
-
-![](images/vanilla-vine.jpg){.tall fig-alt="A vanilla vine climbing a tree trunk on the farm"}
-:::
 :::

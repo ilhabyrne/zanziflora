@@ -260,7 +260,7 @@ a { text-decoration: none; }
 .band-sage { background: $sage-pale; }
 .band-vanilla { background: $lime-pale; }
 .band-forest  {
-  background: $forest-deep;
+  background: $forest;   // a step lighter than the footer, so the two don't merge
   color: rgba(#fff, 0.85);
   h2, h3, .script { color: #fff; }
   .eyebrow { color: $leaf-light; }
